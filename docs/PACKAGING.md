@@ -15,4 +15,4 @@ The release workflow installs and tests the exact native `.run` on Ubuntu 24.04,
 Translations use the provider-owned gettext domain `infiltrator-calendar-bahai`. The provider embeds its compiled messages in the shared object; no standalone locale catalogue is installed. The exact compiled catalogues are checked through the provider ABI before packaging.
 
 
-The package uses the pinned Common manual renderer with `docs/GUIDE.json`. Build prerequisites include `jq` and Ghostscript (`ps2pdf`); neither is installed as provider payload.
+The release includes the verified `docs/GUIDE.pdf`. Maintainers refresh it from `docs/GUIDE.json` with `python3 common/tools/prepare-temporal-release.py` before committing a documentation change. Portable and native builds verify and copy the PDF directly.
