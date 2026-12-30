@@ -1,6 +1,6 @@
 # Bahai Badi Calendar · model
 
-[Complete reference](reference/README.md) · [Rebuild and test](reference/REBUILD.md) · [Coverage register](reference/COVERAGE.md)
+[Reference manual, reconstruction and verification (PDF)](GUIDE.pdf)
 
 The Badí‘ calendar counts years from 1844. Nineteen months of nineteen days make 361 regular days. Ayyám-i-Há supplies the remaining four or five before the last month of fasting. A day begins at sunset. The modern universal rule relates Naw-Rúz to the March equinox and Tehran.
 
