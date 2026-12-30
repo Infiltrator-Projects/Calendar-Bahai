@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `a3cd3d8c6f31`. See the [current packaging](../README.md#packaging).
+
 # Bahai Badi Calendar packaging
 
 Version: `VERSION`. Package: `infiltrator-calendar-bahai`.
@@ -13,6 +15,5 @@ The native package has version `VERSION+native1`; the generic release uses `VERS
 The release workflow installs and tests the exact native `.run` on Ubuntu 24.04, qualifies the two uploaded artifacts, stages a draft release, verifies every remotely uploaded byte, and publishes that draft. Published releases are immutable; product changes require advancing `VERSION`. A rerun for a superseded main commit does not publish.
 
 Translations use the provider-owned gettext domain `infiltrator-calendar-bahai`. The provider embeds its compiled messages in the shared object; no standalone locale catalogue is installed. The exact compiled catalogues are checked through the provider ABI before packaging.
-
 
 The release includes the verified `docs/GUIDE.pdf`. Maintainers refresh it from `docs/GUIDE.json` with `python3 common/tools/prepare-temporal-release.py` before committing a documentation change. Portable and native builds verify and copy the PDF directly.

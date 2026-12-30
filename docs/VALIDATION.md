@@ -1,3 +1,5 @@
+> Historical notes for the previous implementation at `a3cd3d8c6f31`. See the [current build and test](../README.md#build-and-test).
+
 # Bahai Badi Calendar — copy validation
 
 ## Completed checks

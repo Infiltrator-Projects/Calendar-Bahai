@@ -17,44 +17,44 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 
-msgid "Ayym-i-H"
-msgstr ""
+msgid "Ayyám-i-Há"
+msgstr "Ayyám-i-Há"
 
-msgid "Bah"
-msgstr ""
+msgid "Bahá"
+msgstr "Bahá"
 
-msgid "Jall"
-msgstr ""
+msgid "Jalál"
+msgstr "Jalál"
 
-msgid "Jaml"
-msgstr ""
+msgid "Jamál"
+msgstr "Jamál"
 
-msgid "Aamat"
-msgstr ""
+msgid "‘Aẓamat"
+msgstr "‘Aẓamat"
 
-msgid "Nr"
-msgstr ""
+msgid "Núr"
+msgstr "Núr"
 
-msgid "Ramat"
-msgstr ""
+msgid "Raḥmat"
+msgstr "Raḥmat"
 
-msgid "Kalimt"
-msgstr ""
+msgid "Kalimát"
+msgstr "Kalimát"
 
-msgid "Kaml"
-msgstr ""
+msgid "Kamál"
+msgstr "Kamál"
 
-msgid "Asm"
-msgstr ""
+msgid "Asmá’"
+msgstr "Asmá’"
 
-msgid "Izzat"
-msgstr ""
+msgid "‘Izzat"
+msgstr "‘Izzat"
 
-msgid "Mashyyat"
-msgstr ""
+msgid "Mashíyyat"
+msgstr "Mashíyyat"
 
-msgid "Ilm"
-msgstr ""
+msgid "‘Ilm"
+msgstr "‘Ilm"
 
 msgid "Qudrat"
 msgstr "Qudrat"
@@ -62,20 +62,20 @@ msgstr "Qudrat"
 msgid "Qawl"
 msgstr "Qawl"
 
-msgid "Masil"
-msgstr ""
+msgid "Masá’il"
+msgstr "Masá’il"
 
 msgid "Sharaf"
 msgstr "Sharaf"
 
-msgid "Suln"
-msgstr ""
+msgid "Sulṭán"
+msgstr "Sulṭán"
 
 msgid "Mulk"
 msgstr "Mulk"
 
-msgid "Al"
-msgstr ""
+msgid "‘Alá’"
+msgstr "‘Alá’"
 
 #, c-format
 msgid "%d %s %lld B.E."
