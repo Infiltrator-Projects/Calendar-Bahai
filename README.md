@@ -23,3 +23,7 @@ The portable resource is `build/Bahai Badi Calendar.so`. Use `make deb` in a cle
 ## Model boundary
 
 The authoritative test sequence uses the Bahá’í World Centre dates 172–221. The last entry closes the preceding complete year. Dates outside the published interval are projections. This civil date provider does not implement local sunset rollover or a holy-day scheduler.
+
+## Installed files
+
+The portable and native packages install `/System/Libraries/Calendars/Bahai Badi.so` and `/System/Resources/Manuals/Calendars/Bahai Badi.pdf`. The package identifier remains `calendar-bahai`.
